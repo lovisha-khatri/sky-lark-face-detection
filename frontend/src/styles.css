@@ -1,0 +1,6 @@
+body { font-family: Inter, Arial, sans-serif; background:#f3f4f6; margin:0; }
+.card { background:#fff; padding:16px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08); }
+.center { display:flex; align-items:center; justify-content:center; height:100vh; }
+input { display:block; width:280px; padding:8px; margin:8px 0; }
+button { padding:8px 12px; cursor:pointer; }
+.error { color:crimson; margin-top:8px; }

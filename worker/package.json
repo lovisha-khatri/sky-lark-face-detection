@@ -1,0 +1,16 @@
+{
+  "name": "skylark-worker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.16.2",
+    "dotenv": "^16.6.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "prisma": "^6.16.2"
+  }
+}
